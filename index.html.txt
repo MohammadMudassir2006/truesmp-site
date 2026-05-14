@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TrueSMP</title>
+    <style>
+        body {
+            background: #0f0f0f;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 60px;
+        }
+
+        .box {
+            background: #1b1b1b;
+            width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .ip {
+            color: lime;
+            font-size: 28px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            background: lime;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>TrueSMP</h1>
+
+        <p>Semi-Anarchy Minecraft Server</p>
+
+        <p class="ip">play.truesmp.in</p>
+
+        <button onclick="window.location.href='https://discord.gg/YOURINVITE'">
+            Join Discord
+        </button>
+    </div>
+
+</body>
+</html>
